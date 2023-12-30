@@ -9,13 +9,15 @@ https://github.com/vkottler/workspace/wiki/WoW-Important-Spells#introduction
 ## UI SS:
 ![image](https://github.com/mmbrea/WoW/assets/71585108/c49a650a-9ce5-4a44-8ed0-37332a18ea65)
 
+![image](https://github.com/mmbrea/WoW/assets/71585108/d425ea95-ac53-46e8-baf8-bc13ae9c12de)
+
 
 ### More Screenshots
 
 ##### Balance
 ###### Main (Nothing targeted)
 `
-![image](https://github.com/mmbrea/WoW/assets/71585108/3476475c-4319-4e7b-92dc-f22c8c7aa84e)
+![image](https://github.com/mmbrea/WoW/assets/71585108/19045baf-e2c7-4e92-8c42-d73aa684820c)
 `
 
 ##### Feral
