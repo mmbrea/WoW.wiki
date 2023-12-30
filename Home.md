@@ -18,7 +18,10 @@ https://github.com/vkottler/workspace/wiki/WoW-Important-Spells#introduction
 ###### Main (Nothing targeted)
 `
 ![image](https://github.com/mmbrea/WoW/assets/71585108/19045baf-e2c7-4e92-8c42-d73aa684820c)
+![image](https://github.com/mmbrea/WoW/assets/71585108/c481004d-75a6-494a-885f-6083f24a0292)
+
 `
+
 
 ##### Feral
 ###### Main (Nothing Targeted)
