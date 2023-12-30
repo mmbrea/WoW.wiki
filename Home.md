@@ -2,6 +2,11 @@
 Whole page copied and pasted from Vaughn's on 12/30/23: 
 https://github.com/vkottler/workspace/wiki/WoW-Important-Spells#introduction
 
+## Amber's UI Backup: 
+```
+1 39 0 0 0 4 4 UIParent 0.0 -507.8 -1 ##$%%/&('%)$+$ 0 1 0 4 4 UIParent 0.0 -577.5 -1 ##$$%-&('%(#,$ 0 2 0 8 2 MainMenuBar 0.0 4.0 -1 ##$$%)&('%(#,$ 0 3 0 7 7 UIParent 217.9 63.2 -1 #$$%%+&('%(#,$ 0 4 0 7 7 UIParent 313.0 62.8 -1 #$$%%+&('%(#,$ 0 5 0 7 7 UIParent 662.8 96.2 -1 ##$%%)&('%(#,$ 0 6 0 7 7 UIParent 664.0 0.8 -1 ##$%%)&('%(#,$ 0 7 0 3 3 UIParent 514.8 166.2 -1 ##$$%/&('%(#,$ 0 10 0 7 7 UIParent -423.6 42.1 -1 ##$%&('% 0 11 0 8 6 MainMenuBar -4.0 0.0 -1 #$$%&('%,# 0 12 0 2 2 UIParent -489.8 -50.1 -1 ##$$&('% 1 -1 0 4 4 UIParent -15.0 -264.8 -1 #($#%$ 2 -1 0 7 7 UIParent 461.9 0.0 -1 #$$$%) 3 0 0 7 7 UIParent -475.4 127.8 -1 $#3# 3 1 0 4 4 UIParent 391.7 44.7 -1 %$3- 3 2 0 7 7 UIParent 241.7 263.6 -1 %$&$3# 3 3 0 0 0 UIParent 1070.6 -986.0 -1 '$(#)#-k.#/#1$37 3 4 0 0 0 UIParent 1074.3 -992.3 -1 ,#-#.#/#0#1#2- 3 5 0 2 2 UIParent -0.0 -895.0 -1 &$*$3# 3 6 0 2 2 UIParent -312.1 -948.0 -1 -k.C/#4$ 3 7 0 5 5 UIParent -622.0 -85.9 -1 3# 4 -1 0 2 2 UIParent -420.8 -8.7 -1 # 5 -1 0 4 4 UIParent 182.0 -185.0 -1 # 6 0 0 7 7 UIParent -465.4 225.8 -1 ##$#%#&0(*)( 6 1 0 7 7 UIParent 3.3 189.6 -1 ##$#%$'+(()( 7 -1 0 5 5 UIParent -2.0 -479.0 -1 # 8 -1 0 6 6 UIParent 32.2 39.7 -1 #'$g%$&7 9 -1 0 4 4 UIParent 572.9 -272.2 -1 # 10 -1 0 5 5 UIParent -1455.3 86.3 -1 # 11 -1 0 5 5 UIParent -582.2 -212.0 -1 # 12 -1 0 2 2 UIParent 0.0 0.0 -1 ##$# 13 -1 0 0 0 UIParent 794.4 -1172.0 -1 ##$#%#&# 14 -1 0 8 6 MicroMenuContainer -3.5 -0.5 -1 ##$#%# 15 0 0 3 3 UIParent 2.0 -591.5 -1 # 15 1 1 7 1 MainStatusTrackingBarContainer 0.0 0.0 -1 # 16 -1 1 5 5 UIParent 0.0 0.0 -1 #( 17 -1 1 1 1 UIParent 0.0 -100.0 -1 ## 18 -1 0 5 5 UIParent 0.0 133.3 -1 #- 19 -1 1 7 7 UIParent 0.0 0.0 -1 ##
+```
+
 ### Screenshots
 
 ##### Balance
