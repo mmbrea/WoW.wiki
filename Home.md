@@ -1,13 +1,6 @@
 ## Notes:
-![image](https://github.com/vkottler/workspace/assets/71585108/b83b2593-dcbe-492e-a7ef-0fbc08babe0f)
-
-## SS of Rawra-A52 layout 
-![image](https://github.com/vkottler/workspace/assets/71585108/507ec11b-1685-4ce7-8ffe-7dfa7bf26869)
-![image](https://github.com/vkottler/workspace/assets/71585108/7dfd8dc3-0f73-4377-aa69-cda687d831b4)
-
-
-
-
+Whole page copied and pasted from Vaughn's on 12/30/23: 
+https://github.com/vkottler/workspace/wiki/WoW-Important-Spells#introduction
 
 ### Screenshots
 
